@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="s1">
+  <h3>Step 1</h3>
+  Name: <input id="n"><br><br>
+  Email: <input id="e"><br><br>
+  <button onclick="next()">Next</button>
+</div>
+
+<div id="s2" style="display:none;">
+  <h3>Step 2 (Summary)</h3>
+  Name: <span id="sn"></span><br>
+  Email: <span id="se"></span><br><br>
+  <button onclick="back()">Back</button>
+</div>
+
+<script>
+function next(){
+  sn.innerHTML = n.value;
+  se.innerHTML = e.value;
+  s1.style.display = "none";
+  s2.style.display = "block";
+}
+function back(){
+  s2.style.display = "none";
+  s1.style.display = "block";
+}
+</script>
+
+</body>
+</html>
